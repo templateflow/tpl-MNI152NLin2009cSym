@@ -1,0 +1,20 @@
+2.0.0 2026-12-07
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 3 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: RRID with its prefix; res blocks follow the file names
+    and the image headers; BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line; docs/licenses/ has the text of CC0-1.0.
+  - Atlases: tpl-MNI152NLin2009cSym_atlases.tsv describes the atlases (each row
+    generates its atlas-<label>_description.json).
+  - New files: README.md, docs/atlases/CerebrA.md,
+    tpl-MNI152NLin2009cSym_atlas-CerebrA_dseg.json.
+  - tpl-MNI152NLin2009cSym_atlas-CerebrA_dseg.tsv: the column hemisphere (not hemi,
+    an entity name: as a key of the table's JSON sidecar, it made queries with
+    hemi=None miss the CerebrA image and table).
+  - tpl-MNI152NLin2009cSym_res-1_{T1w,T2w,PD}.nii.gz: written again from the MNI's files
+    (mni_icbm152_nlin_sym_09c_nifti.zip) as int16 with scl_slope max(x) / 32767 and
+    scl_inter 0 (scripts/rescale_intensities.py): they read as the MNI's values within
+    0.0016. The previous copies had truncated them to whole numbers (99 to 105 distinct
+    intensities).
