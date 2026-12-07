@@ -1,0 +1,12 @@
+2.0.0 2026-12-07
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 3 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: RRID with its prefix; res blocks follow the file names
+    and the image headers; BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HPND-MNI (was 'See LICENSE file'); LICENSE starts
+    with its SPDX-License-Identifier line; docs/licenses/ has the text of CC0-1.0.
+  - Atlases: tpl-MNI152NLin2009cSym_atlases.tsv describes the atlases (each row
+    generates its atlas-<label>_description.json).
+  - New files: README.md, docs/atlases/CerebrA.md,
+    tpl-MNI152NLin2009cSym_atlas-CerebrA_dseg.json.
