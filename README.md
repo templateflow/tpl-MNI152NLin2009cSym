@@ -44,9 +44,13 @@ of the template.
 ## Files
 
 The files come from the MNI's NIfTI distribution (`mni_icbm152_nlin_sym_09c_nifti.zip`).
-`scripts/sanitize.py` reoriented them to RAS, set their data types (int16 for the T1w, T2w and
-PD images and the atlas, uint8 for masks, float32 for probability maps), and labelled their
-coordinates as MNI152 space (NIfTI sform and qform codes 4).
+`scripts/sanitize.py` reoriented them to RAS, set their data types (int16 for the atlas, uint8 for
+masks, float32 for probability maps), and labelled their coordinates as MNI152 space (NIfTI sform
+and qform codes 4). The T1w, T2w and PD images are stored as int16 with a scaling slope
+(`scl_slope` about 0.003, `scl_inter` 0; `scripts/rescale_intensities.py`), so they read as the
+MNI's values within 0.0016. The copies added to TemplateFlow in 2020 had only 99 to 105 distinct
+intensities, because `scripts/sanitize.py` cast the MNI's values to int16 without their scaling,
+which truncated them to whole numbers; they were replaced in December 2026.
 
 | Files | Content |
 |---|---|

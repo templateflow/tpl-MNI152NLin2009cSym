@@ -13,3 +13,8 @@
   - tpl-MNI152NLin2009cSym_atlas-CerebrA_dseg.tsv: the column hemisphere (not hemi,
     an entity name: as a key of the table's JSON sidecar, it made queries with
     hemi=None miss the CerebrA image and table).
+  - tpl-MNI152NLin2009cSym_res-1_{T1w,T2w,PD}.nii.gz: written again from the MNI's files
+    (mni_icbm152_nlin_sym_09c_nifti.zip) as int16 with scl_slope max(x) / 32767 and
+    scl_inter 0 (scripts/rescale_intensities.py): they read as the MNI's values within
+    0.0016. The previous copies had truncated them to whole numbers (99 to 105 distinct
+    intensities).
