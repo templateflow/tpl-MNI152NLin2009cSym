@@ -1,2 +1,0 @@
-atlas_id	name	license	description	authors	curators	references_and_links	readme
-atlas-CerebrA	Cerebrum Atlas (CerebrA)	CC0-1.0	Cortical and subcortical labels of Mindboggle-101, registered non-linearly to the symmetric MNI-ICBM2009c template and edited by hand (Manera et al., 2020).	["Manera AL", "Dadar M", "Fonov V", "Collins DL"]	["Esteban O"]	["https://doi.org/10.1038/s41597-020-0557-9", "https://doi.org/10.12751/g-node.be5e62"]	docs/atlases/CerebrA.md
