@@ -7,15 +7,15 @@
     "McKinstry RC",
     "Collins DL"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Fonov V",
     "Esteban O"
   ],
   "Identifier": "MNI152NLin2009cSym",
-  "License": "See LICENSE file",
+  "License": "LicenseRef-HPND-MNI",
   "Name": "ICBM 152 Nonlinear Symmetrical template version 2009c",
-  "RRID": "SCR_008796",
+  "RRID": "RRID:SCR_008796",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2010.07.033",
     "https://doi.org/10.1016/S1053-8119(09)70884-5",
@@ -23,7 +23,7 @@
     "https://doi.org/10.1007/3-540-48714-X_16"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
     "1": {
       "origin": [
@@ -42,7 +42,7 @@
         1.0
       ]
     },
-    "iso4mm": {
+    "4": {
       "origin": [
         -93.2,
         14.926,
