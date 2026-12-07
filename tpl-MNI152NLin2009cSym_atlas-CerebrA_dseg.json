@@ -1,0 +1,18 @@
+{
+  "hemi": {
+    "Description": "The hemisphere of the label.",
+    "Levels": {
+      "L": "left",
+      "R": "right"
+    }
+  },
+  "mindboggle_index": {
+    "Description": "The label of the region in Mindboggle-101 (MB ID), from which the CerebrA label derives."
+  },
+  "dice_kappa": {
+    "Description": "Dice kappa between the CerebrA label and the original Mindboggle-101 label, registered to MNI-ICBM2009c."
+  },
+  "notes": {
+    "Description": "The corrections made to the label, if any."
+  }
+}
