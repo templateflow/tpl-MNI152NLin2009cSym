@@ -1,5 +1,5 @@
 {
-  "hemi": {
+  "hemisphere": {
     "Description": "The hemisphere of the label.",
     "Levels": {
       "L": "left",
