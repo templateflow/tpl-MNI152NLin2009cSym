@@ -18,3 +18,7 @@
     scl_inter 0 (scripts/rescale_intensities.py): they read as the MNI's values within
     0.0016. The previous copies had truncated them to whole numbers (99 to 105 distinct
     intensities).
+  - README.md: the T1w sequence is no longer called 3D, which the paper does not say; the
+    echo times follow PDw (34 ms) and T2w (120 ms) in that order; and the symmetric model is
+    described as Fonov et al. (2011) build it, each new average replaced by its mean with
+    its mirror image.
