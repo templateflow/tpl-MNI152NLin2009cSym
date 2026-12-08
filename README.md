@@ -15,9 +15,9 @@ and their sampling differs from the 2009a versions.
 scanned on a Philips 1.5 T Gyroscan at the MNI as part of the ICBM project
 (Mazziotta et al., 1995). These are the subjects of the linear ICBM152 template.
 
-- T1w: 3D spoiled gradient echo, sagittal, 140 contiguous 1 mm slices,
+- T1w: spoiled gradient echo, sagittal, 140 contiguous 1 mm slices,
   TR 18 ms, TE 10 ms, flip angle 30°.
-- T2w and PDw: dual-contrast fast spin echo, axial, TR 3300 ms, TE 34 ms and 120 ms,
+- PDw and T2w: dual-contrast fast spin echo, axial, TR 3300 ms, TE 34 ms and 120 ms,
   2 mm slices.
 
 ## Methods
@@ -32,8 +32,8 @@ at each iteration, every scan was registered nonlinearly to the current average 
 (Collins et al., 1995), and a new average was computed from the registered scans,
 with registrations at finer scales as the iterations went on (20 iterations until convergence).
 For the symmetric template, each scan was registered twice per iteration, as it is and flipped
-left to right, and the two mappings were constrained to agree, so that the average has no
-left-right asymmetry (Fonov et al., 2011).
+left to right, with the two mappings constrained to agree, and each new average was replaced by
+its mean with its mirror image, so that the average is symmetric (Fonov et al., 2011).
 
 The T2w, PDw and tissue probability maps were averaged with the deformations estimated on the
 T1w scans. The tissue probability maps (CSF, GM, WM) come from a genetic tissue classification
