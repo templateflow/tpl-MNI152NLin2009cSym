@@ -22,3 +22,5 @@
     echo times follow PDw (34 ms) and T2w (120 ms) in that order; and the symmetric model is
     described as Fonov et al. (2011) build it, each new average replaced by its mean with
     its mirror image.
+  - README.md: the fourth author of Tohka et al. (2007) is MacKenzie-Graham A (was
+    Graham AM, from Crossref's record, which splits the surname).
