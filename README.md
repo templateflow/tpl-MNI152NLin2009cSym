@@ -70,7 +70,7 @@ describes how it was made and evaluated.
 ## License
 
 The template is distributed under the MNI's copyright notice (`LicenseRef-HPND-MNI`, in `LICENSE`).
-CerebrA is distributed under CC0 1.0 (`docs/licenses/CC0-1.0.txt`).
+CerebrA is distributed under CC0 1.0 (`tf::docs/licenses/CC0-1.0.txt`).
 
 ## References
 
