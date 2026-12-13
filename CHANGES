@@ -24,3 +24,6 @@
     its mirror image.
   - README.md: the fourth author of Tohka et al. (2007) is MacKenzie-Graham A (was
     Graham AM, from Crossref's record, which splits the surname).
+  - docs/licenses/CC0-1.0.txt removed (n/a in .renames.tsv, so S3 keeps serving it): the
+    TemplateFlow Archive holds the text of CC0-1.0, and README.md names it there
+    (tf::docs/licenses/CC0-1.0.txt).
